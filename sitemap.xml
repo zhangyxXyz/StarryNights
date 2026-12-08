@@ -11,7 +11,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/icons/index.html</loc>
+    <loc>https://onlyzyx.com/icons/</loc>
     
     <lastmod>2026-11-05</lastmod>
     
@@ -29,7 +29,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/friend-circle/index.html</loc>
+    <loc>https://onlyzyx.com/friend-circle/</loc>
     
     <lastmod>2026-11-04</lastmod>
     
@@ -38,7 +38,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/about/index.html</loc>
+    <loc>https://onlyzyx.com/about/</loc>
     
     <lastmod>2026-10-31</lastmod>
     
@@ -47,7 +47,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/friend-links/index.html</loc>
+    <loc>https://onlyzyx.com/friend-links/</loc>
     
     <lastmod>2026-10-31</lastmod>
     
@@ -56,7 +56,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/webstack-links/index.html</loc>
+    <loc>https://onlyzyx.com/webstack-links/</loc>
     
     <lastmod>2026-10-10</lastmod>
     
@@ -65,7 +65,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/statistics/index.html</loc>
+    <loc>https://onlyzyx.com/status/</loc>
     
     <lastmod>2026-10-10</lastmod>
     
@@ -74,7 +74,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/status/index.html</loc>
+    <loc>https://onlyzyx.com/statistics/</loc>
     
     <lastmod>2026-10-10</lastmod>
     
@@ -83,7 +83,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/projects/index.html</loc>
+    <loc>https://onlyzyx.com/projects/</loc>
     
     <lastmod>2026-10-10</lastmod>
     
@@ -92,7 +92,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/festival/index.html</loc>
+    <loc>https://onlyzyx.com/festival/</loc>
     
     <lastmod>2026-10-10</lastmod>
     
@@ -137,7 +137,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/waline-emoji/bilibili/info.json</loc>
+    <loc>https://onlyzyx.com/waline-emoji/alus/info.json</loc>
     
     <lastmod>2026-09-20</lastmod>
     
@@ -146,7 +146,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/waline-emoji/alus/info.json</loc>
+    <loc>https://onlyzyx.com/waline-emoji/bilibili/info.json</loc>
     
     <lastmod>2026-09-20</lastmod>
     
@@ -182,24 +182,6 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/posts/61108.html</loc>
-    
-    <lastmod>2023-05-07</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/posts/62035.html</loc>
-    
-    <lastmod>2023-05-07</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://onlyzyx.com/posts/39295.html</loc>
     
     <lastmod>2023-05-07</lastmod>
@@ -218,7 +200,25 @@
   </url>
   
   <url>
+    <loc>https://onlyzyx.com/posts/61108.html</loc>
+    
+    <lastmod>2023-05-07</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://onlyzyx.com/posts/50504.html</loc>
+    
+    <lastmod>2023-05-07</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/posts/62035.html</loc>
     
     <lastmod>2023-05-07</lastmod>
     
@@ -335,7 +335,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/posts/22387.html</loc>
+    <loc>https://onlyzyx.com/posts/14289.html</loc>
     
     <lastmod>2022-06-12</lastmod>
     
@@ -344,7 +344,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/posts/14289.html</loc>
+    <loc>https://onlyzyx.com/posts/22387.html</loc>
     
     <lastmod>2022-06-12</lastmod>
     
@@ -356,15 +356,6 @@
     <loc>https://onlyzyx.com/posts/48735.html</loc>
     
     <lastmod>2022-06-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/posts/57350.html</loc>
-    
-    <lastmod>2022-06-11</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -398,7 +389,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/posts/41700.html</loc>
+    <loc>https://onlyzyx.com/posts/57350.html</loc>
     
     <lastmod>2022-06-11</lastmod>
     
@@ -416,7 +407,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/posts/22084.html</loc>
+    <loc>https://onlyzyx.com/posts/41700.html</loc>
     
     <lastmod>2022-06-11</lastmod>
     
@@ -426,6 +417,15 @@
   
   <url>
     <loc>https://onlyzyx.com/posts/38941.html</loc>
+    
+    <lastmod>2022-06-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/posts/22084.html</loc>
     
     <lastmod>2022-06-11</lastmod>
     
@@ -444,15 +444,6 @@
   
   <url>
     <loc>https://onlyzyx.com/posts/33328.html</loc>
-    
-    <lastmod>2022-06-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/posts/11811.html</loc>
     
     <lastmod>2022-06-11</lastmod>
     
@@ -480,6 +471,15 @@
   
   <url>
     <loc>https://onlyzyx.com/posts/55924.html</loc>
+    
+    <lastmod>2022-06-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/posts/11811.html</loc>
     
     <lastmod>2022-06-11</lastmod>
     
@@ -596,7 +596,7 @@
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/guestbook/index.html</loc>
+    <loc>https://onlyzyx.com/guestbook/</loc>
     
     <lastmod>2020-09-19</lastmod>
     
@@ -679,120 +679,120 @@
 
   <url>
     <loc>https://onlyzyx.com/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
 
   
   <url>
-    <loc>https://onlyzyx.com/tags/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/tags/DesignPattern/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/tags/Lua/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/tags/Lua%E8%AF%AD%E6%B3%95/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/tags/Latex/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/tags/MathJax/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://onlyzyx.com/tags/C/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://onlyzyx.com/tags/C-%E5%AE%9E%E6%88%98/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/tags/%E9%9A%8F%E7%AC%94/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://onlyzyx.com/tags/Hexo/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/tags/Latex/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/tags/MathJax/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://onlyzyx.com/tags/Shoka/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://onlyzyx.com/tags/Secret/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://onlyzyx.com/tags/ShokaX/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/tags/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/tags/DesignPattern/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/tags/Lua/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/tags/Lua%E8%AF%AD%E6%B3%95/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://onlyzyx.com/tags/LeetCode/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://onlyzyx.com/tags/Sublime/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://onlyzyx.com/tags/Sublime%E9%85%8D%E7%BD%AE/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/tags/%E9%9A%8F%E7%AC%94/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -800,92 +800,92 @@
 
   
   <url>
-    <loc>https://onlyzyx.com/categories/DesignPattern/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/categories/Lua/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <loc>https://onlyzyx.com/categories/Cpp/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://onlyzyx.com/categories/Note/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/categories/Cpp/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/categories/%E9%9A%8F%E7%AC%94/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/categories/Note/Hexo/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/categories/Note/Latex/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://onlyzyx.com/categories/Cpp/Cpp%E5%AE%9E%E6%88%98/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://onlyzyx.com/categories/LeetCode/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <loc>https://onlyzyx.com/categories/Note/Hexo/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/categories/Note/Latex/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/categories/DesignPattern/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/categories/Lua/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://onlyzyx.com/categories/Note/Hexo/Shoka/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/categories/LeetCode/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://onlyzyx.com/categories/Note/Hexo/ShokaX/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://onlyzyx.com/categories/Sublime/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://onlyzyx.com/categories/Windows/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/categories/Sublime/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://onlyzyx.com/categories/%E9%9A%8F%E7%AC%94/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
